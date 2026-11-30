@@ -26,6 +26,31 @@ export type Article = {
 
 export const ARTICLES: Article[] = [
   {
+    slug: "heat-treatment-in-a-quote-to-a-gulf-buyer",
+    title: "Heat treatment in a quote to a Gulf buyer: condition, hardness and when it is done",
+    date: "2026-11-30",
+    summary:
+      "If a Gulf RFQ names heat treatment, the quote should repeat the condition, the hardness range, and whether it comes before or after finish machining.",
+    bucket: "sourcing",
+    body: [
+      "If a Gulf RFQ names heat treatment, the quote should repeat the condition, the hardness range, and whether it comes before or after finish machining. Those three lines are what the buyer checks when the parts arrive. They are also what the buyer was asked to put in the request for quotation (RFQ) in the first place ([what to put in an RFQ for machined parts](https://sourza.com/resources/rfq-for-machined-parts-what-to-put-in-it-before-you-send)). A quote that writes them back answers the same question the RFQ asked. One that says \"heat treatment as required\" leaves the buyer to guess what you priced.",
+      "## What should the quote repeat back about heat treatment?",
+      "Copy the condition word for word from the drawing or the standard it cites. Don't swap \"hardened\" for a named condition, or a named condition for \"hardened\". Give the hardness range with its scale, exactly as the drawing gives it, and where it is measured if the drawing says: surface, core, or a named face. If the drawing gives a case depth for a surface-hardened part, repeat that too. If the heat treatment goes to an outside shop, say so, and keep it inside the weeks you quote ([lead time in a quote to a Gulf buyer](https://sourza.com/resources/lead-time-in-a-quote-to-a-gulf-buyer)). Otherwise the buyer will assume it happens under your roof. It is the same repeat-back habit as the rest of the quote ([how to quote against a Gulf RFQ](https://sourza.com/resources/how-to-quote-against-a-gulf-rfq)).",
+      "## Why does \"before or after finish machining\" change the process route?",
+      "Because heat treatment can change a part's shape and size. On carburised parts, correcting that means grinding afterwards ([study on heat-treatment distortion](https://pmc.ncbi.nlm.nih.gov/articles/PMC10744828/)). Treat after finish machining, and the tight features may need grinding or another finishing step afterwards, or stock left for one. Treat before, and you are machining harder material, with the tooling and cycle time that brings. Same drawing, different route. So say which route your quote is based on. If the drawing doesn't say and you picked one, write it down as your assumption. The route stays your call. The buyer just needs to know which one they are buying.",
+      "Picture this: two plants quote the same shaft. One treats before finish machining. The other treats after and grinds the bearing seats. Neither says so, and the buyer compares two numbers that price different work.",
+      "## What should the mill test certificate or inspection documents show?",
+      "The mill's certificate covers the bar as the mill supplied it. If the RFQ asks for a mill test certificate to EN 10204 3.1, that certificate reports the material, not what your furnace or your heat treater did to it afterwards ([our mill test certificate guide](https://sourza.com/resources/mill-test-certificates-ask-for-en-10204-3-1-in-the-rfq)). So the hardness after heat treatment needs its own record, and the quote should say what you will send:",
+      "- A heat-treatment record from your shop or the outside heat treater, tied to the heat number on your route card.",
+      "- Hardness readings on the dimensional report, saying how many pieces and where on the part.",
+      "If the buyer wants a third-party inspector to witness hardness testing, agree it before the batch runs, not at dispatch.",
+      "## What should the quote say if the RFQ is silent?",
+      "Don't stay silent too. If the drawing shows no heat treatment, write it: \"no heat treatment; material supplied in the condition stated on the mill certificate\". If the drawing only hints at it, say a hardness on one face or a note that isn't clear, ask one question before you quote, or state your assumption and say it is open to correction. A stated assumption can be accepted or corrected in one email. An unstated one turns up at inspection. The plant stays the exporter, and the record the buyer reads on arrival is yours.",
+      "In short: If a Gulf RFQ names heat treatment, the quote should repeat the condition, the hardness range, and whether it comes before or after finish machining. Then say which record will show the hardness was met.",
+      "Make machined parts for export to the Gulf? Tell us about your plant and how you work. [Tell us about your plant](https://sourza.com/#introduction)",
+    ],
+  },
+  {
     slug: "material-grade-equivalents-in-quotes",
     title: "Material grade equivalents in quotes from Indian plants: what to accept in writing",
     date: "2026-11-27",
