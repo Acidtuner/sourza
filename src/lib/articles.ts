@@ -26,6 +26,28 @@ export type Article = {
 
 export const ARTICLES: Article[] = [
   {
+    slug: "first-article-inspection-for-machined-parts-from-india",
+    title: "First article inspection for machined parts from India: what to approve before the batch runs",
+    date: "2026-12-02",
+    summary:
+      "Before an Indian plant runs the batch, ask for one first-article part and a report with measured values against your drawing, and approve it in writing.",
+    bucket: "sourcing",
+    body: [
+      "Before an Indian plant runs the batch, ask for one first-article part and a report with measured values against your drawing, and approve it in writing.",
+      "## What is a first article, and why approve it before the batch?",
+      "A first article is the first part off the production setup: the machine, program, fixtures and material the batch will use. It is not a sample made another way. Approving it means one part has been checked against every dimension and note on the drawing before the plant commits material and machine time to the rest. If something is wrong, it is wrong on one part, not on the order ([vetting a machined parts plant in India](https://sourza.com/resources/vetting-a-machined-parts-plant-in-india)).",
+      "## What should the first article inspection report show?",
+      "A first article inspection (FAI) report should give measured values, not ticks. Each dimension and note on the drawing gets a number, and the report uses the same numbers, so every line maps back to the drawing. Next to each: the tolerance, the measured value and the instrument used. The report names the part number, the drawing revision, the material grade and the heat number, which should match the mill test certificate to EN 10204 3.1 ([our mill test certificate guide](https://sourza.com/resources/mill-test-certificates-ask-for-en-10204-3-1-in-the-rfq)), plus any heat treatment or surface finish record. If you want photos, or the part itself, say so. Put all of it in the request for quotation (RFQ), not only the purchase order (PO). A full report takes inspection time, and the plant should price it ([our RFQ guide](https://sourza.com/resources/rfq-for-machined-parts-what-to-put-in-it-before-you-send)). This is buying practice, not a standard. If your sector requires a specific first article standard, name that one instead.",
+      "## How long does the plant wait for your approval, and what happens to lead time?",
+      "As long as you take. While the first article is with you, the plant's clock waits, and a careful quote says so ([lead time in a quote to a Gulf buyer](https://sourza.com/resources/lead-time-in-a-quote-to-a-gulf-buyer)). So put your own turnaround in writing: how many working days you need once the report arrives, who on your side signs off, and in what form. An email naming the drawing revision and the report reference is enough, if both sides agree it is. If the part goes to a third-party inspector or your end customer first, add that time.",
+      "Picture this: the report lands on a Thursday, the engineer who approves is travelling, and nobody replies for a week. The dispatch date moves by that week. Nobody on the plant floor did anything wrong.",
+      "## What should you do if the first article is out of tolerance?",
+      "Decide in writing, one of three ways. Reject it and ask for a new first article and a new report once the plant has corrected the setup. Accept a deviation for this order only, naming the feature and the measured value you accept, if your engineer says the part still works. Or change the drawing, which means a new revision. If the quote says a revision restarts lead time, it runs again from the revised approval. Don't approve \"with comments\" and let the batch run. The batch will follow the first article, not the comments. Ask the plant what caused the miss and what it changed. If a feature came in close to its limit, ask for it to be measured on more pieces from the batch. The plant stays the exporter and keeps its own inspection records. Your written approval is the record of what you accepted. We don't inspect parts or sign off a first article for you.",
+      "In short: Before an Indian plant runs the batch, ask for one first-article part and a report with measured values against your drawing, and approve it in writing. Set your own turnaround, and put any deviation you accept on paper.",
+      "Got a part you're trying to source? Send us the drawing or a plain description and we'll turn it into a brief. [Tell us about your part](https://sourza.com/#introduction)",
+    ],
+  },
+  {
     slug: "heat-treatment-in-a-quote-to-a-gulf-buyer",
     title: "Heat treatment in a quote to a Gulf buyer: condition, hardness and when it is done",
     date: "2026-11-30",
