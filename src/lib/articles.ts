@@ -26,6 +26,28 @@ export type Article = {
 
 export const ARTICLES: Article[] = [
   {
+    slug: "rejections-in-a-quote-to-a-gulf-buyer",
+    title: "Rejections from a Gulf buyer: what your quote should say before the first shipment",
+    date: "2026-12-04",
+    summary:
+      "A quote to a Gulf buyer should say how a rejection is judged, how soon to report it, and whether you rework, replace or credit, before the first shipment.",
+    bucket: "sourcing",
+    body: [
+      "A quote to a Gulf buyer should say how a rejection is judged, how soon to report it, and whether you rework, replace or credit, before the first shipment. Those rejection terms in an export quote belong with the drawing revision, the Incoterm and the validity date you already state ([how to quote against a Gulf RFQ](https://sourza.com/resources/how-to-quote-against-a-gulf-rfq)). This is quoting practice, not a standard clause. It is disclosure, not a guide to pricing a warranty or a rejection allowance. Write the lines into the quote, then into the purchase order (PO), while both sides are still reading the same document.",
+      "## Against what should a rejection be judged: the drawing revision and the agreed inspection report?",
+      "Against the drawing revision on the PO, and against the inspection report you agreed to send with the shipment ([first article inspection](https://sourza.com/resources/first-article-inspection-for-machined-parts-from-india)). The report should give measured values, not ticks, on the pieces and features the request for quotation (RFQ) asked for, and it should use that same revision ([export documents for UAE buyers](https://sourza.com/resources/export-documents-for-uae-buyers-of-machined-parts)). A report against an older revision is a question, not a pass. Name those two references in the quote, plus any other record you agreed, such as the mill test certificate. If the buyer measures with a different method, or against a different revision, that is a different claim. We don't inspect parts, sign off a rejection, or settle the claim for either side. The plant stays the exporter and keeps its own inspection records.",
+      "## Within what period should the buyer report a rejection, and with what evidence?",
+      "Name the period in the quote, and name the event it starts from: arrival, or delivery under the Incoterm, if that is what you agree. Don't leave the start event out; a number of days on its own can mean two different clocks. Ask for evidence with the report: photos and measured values against the drawing, the part number and the revision. Say who on the buyer's side reports, and in what form. An email is enough, if both sides agree it is. If the quote is silent, you find out after the parts have been in their stores, with no agreed clock and no agreed evidence.",
+      "## Rework, replace or credit: what should the quote say up front?",
+      "Say which remedy you offer, or in what order you will consider them: rework the rejected machined parts, replace them, or credit them. If reworked or replaced pieces need the buyer's approval before they ship again, say so. If the quote says a replacement restarts lead time, it runs again from the new approval or the new dispatch, whichever you write down ([lead time in a quote to a Gulf buyer](https://sourza.com/resources/lead-time-in-a-quote-to-a-gulf-buyer)). Don't treat a restart as automatic.",
+      "## Who arranges the return or local rework, and under which Incoterm?",
+      "The Incoterm in the quote says where your delivery ended on the way out. It does not, by itself, say who organises a return or who pays the freight back. Under FOB and CIF, risk on the outbound shipment passes once the goods are on board in India; under DAP, it passes at the named place in the UAE ([FOB vs CIF vs DAP](https://sourza.com/resources/fob-vs-cif-vs-dap-for-machined-parts-from-india)). A return to your plant, or local rework in the UAE, is a separate arrangement. Write who arranges it, who pays, and where the rejected parts go. Confirm the wording with your advisor or forwarder.",
+      "Picture this: the quote is silent on rejections. The parts land, the buyer emails that a bore is oversize, and asks you to collect the lot from their warehouse and replace it. You quoted FOB, so your delivery ended on board in India. Nobody agreed who arranges the return, who pays the freight, or whether you rework, replace or credit. The parts sit while the emails go back and forth.",
+      "In short: A quote to a Gulf buyer should say how a rejection is judged, how soon to report it, and whether you rework, replace or credit, before the first shipment. Write the reference documents, the reporting period and evidence, the remedy, and who arranges a return.",
+      "Make machined parts for export to the Gulf? Tell us about your plant and how you work. [Tell us about your plant](https://sourza.com/#introduction)",
+    ],
+  },
+  {
     slug: "first-article-inspection-for-machined-parts-from-india",
     title: "First article inspection for machined parts from India: what to approve before the batch runs",
     date: "2026-12-02",
