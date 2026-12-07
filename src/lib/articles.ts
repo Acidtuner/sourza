@@ -26,6 +26,27 @@ export type Article = {
 
 export const ARTICLES: Article[] = [
   {
+    slug: "india-uae-cepa-rules-of-origin-for-machined-parts",
+    title: "Rules of origin under India–UAE CEPA: when machined parts count as Indian",
+    date: "2026-12-07",
+    summary:
+      "Machined parts from India get the India–UAE CEPA rate only if they meet the product-specific rule for their HS code, and the certificate of origin says so.",
+    bucket: "policy",
+    body: [
+      "Machined parts from India get the India–UAE CEPA rate only if they meet the product-specific rule for their HS code, and the certificate of origin says so. Under Article 3.2 of the [rules of origin chapter](https://www.commerce.gov.in/files/2025-04/Chapter-3.pdf), a product originates if it is wholly obtained in India, or if it has gone through \"sufficient working or production\" under the product-specific rule for its HS code. Rules change; confirm with your advisor.",
+      "## What does \"originating\" mean under India–UAE CEPA?",
+      "Wholly obtained covers things grown, mined, fished or caught in India, and products made only from those (Article 3.3). A shaft turned from imported bar is not on that list, so the product-specific rule decides. The final manufacture before export has to happen in India (Article 3.2). And some work never makes a part originating on its own. Article 3.5 lists, among others, \"sharpening, simple grinding or simple cutting\", \"simple painting and polishing\" and \"simple testing, calibration, inspection or certification\". \"Simple\" there means work that needs neither special skills nor machines especially produced or installed for it.",
+      "## Where do you find the rule for your part's HS code?",
+      "In Annex 3B, the [product-specific rules](https://www.commerce.gov.in/files/2025-04/Chapter-3-Annex-3B.pdf), listed by HS chapter, heading or subheading. Chapter 73, articles of iron or steel, reads \"CTSH + VA 40%\". Chapter 76, aluminium, reads \"CTSH + VA 45%\". Chapter 84, machinery and mechanical appliances and their parts, reads \"CTH + VA 40%\"; check the current annex entry for your heading. CTH means a change of heading, the first four digits, from the inputs to the part. CTSH means a change of subheading, the first six. VA is value addition, set on an FOB basis and five percentage points lower when worked on the Ex Works price (Annex 3B, Rule 1). The rule depends on the code, so agree it with the plant [before the PO](https://sourza.com/resources/rfq-for-machined-parts-what-to-put-in-it-before-you-send). Rule 2 of the annex provides for a review of these rules, so read the current text, not a summary.",
+      "## What happens if the plant uses imported bar or castings?",
+      "Imported bar and castings are non-originating materials, valued at their CIF value when imported (Article 3.1). The plant chooses how to work out value addition: the FOB value or Ex Works price minus the value of non-originating materials, over that price; or originating materials plus direct labour plus direct overhead, over that price (Article 3.2). An input that doesn't make the required tariff change can still count as originating if the total value of such inputs is no more than 10% of the FOB value or Ex Works price (Article 3.4). Materials originating in the UAE count as originating too (Article 3.7). These sums belong to the plant and its issuing authority. You don't need the cost sheet. You need a clear answer.",
+      "## What should you ask the plant for before you claim the preferential rate?",
+      "Four things, in the RFQ. The six-digit HS code the plant will declare. Whether it expects the part to qualify, and on which criterion: Box 5 of the certificate carries \"WO\" for wholly obtained or \"PSR\" for the product-specific rule (Annex 3E). Confirmation that the plant, as exporter, will apply for the [CEPA certificate of origin](https://sourza.com/resources/cepa-certificate-of-origin-for-exports-to-the-uae-step-by-step). And a copy of the certificate with the invoice and packing list before the vessel sails, so your broker can check it early. The plant answers for the origin claim: it keeps the cost records behind it for at least five years (Article 3.19). On your side, check the [UAE rate for the code](https://sourza.com/resources/india-uae-cepa-duty-on-engineering-goods). Last checked 30 Nov 2026 against the agreement text on commerce.gov.in. Rules change; confirm with your advisor.",
+      "In short: Machined parts from India get the India–UAE CEPA rate only if they meet the product-specific rule for their HS code, and the certificate of origin says so. Ask the plant for the code, the origin criterion and the certificate before the PO, and let the plant keep its cost sheet.",
+      "Got a part you're trying to source? Send us the drawing or a plain description and we'll turn it into a brief. [Tell us about your part](https://sourza.com/#introduction)",
+    ],
+  },
+  {
     slug: "rejections-in-a-quote-to-a-gulf-buyer",
     title: "Rejections from a Gulf buyer: what your quote should say before the first shipment",
     date: "2026-12-04",
