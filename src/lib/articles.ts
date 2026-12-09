@@ -26,6 +26,28 @@ export type Article = {
 
 export const ARTICLES: Article[] = [
   {
+    slug: "supplier-registration-with-a-gulf-buyer",
+    title: "Supplier registration with a Gulf buyer: the documents to have ready before the form arrives",
+    date: "2026-12-09",
+    summary:
+      "Have your IEC, GST certificate, company documents, signed bank details and quality evidence ready before a Gulf buyer's supplier registration form arrives.",
+    bucket: "sourcing",
+    body: [
+      "Have your IEC, GST certificate, company documents, signed bank details and quality evidence ready before a Gulf buyer's supplier registration form arrives. Each buyer writes its own form, so there is no fixed list. Completing it is not an order. It puts your plant on the list of suppliers the buyer can raise a purchase order (PO) to, and nothing more.",
+      "## What does a Gulf buyer's supplier registration form ask for?",
+      "Each form is different, so read the whole form before you start. Expect sections on who you are, how you get paid, what you make, and how you check it: legal name and address as they appear on your registrations, contacts for sales, quality and accounts, bank details, a product range and machine list, and quality evidence. Some forms add a signed declaration or a code of conduct. A question near the end can need a document that takes days to find. Keep one master set of answers and documents, so the next supplier registration form is copying, not searching.",
+      "## Which Indian registrations should you have to hand: IEC, GST and company documents?",
+      "Start with the Importer-Exporter Code (IEC). Under the Foreign Trade Policy 2023, no goods may be exported without an IEC unless specifically exempted, and the IEC is the same as the entity's PAN. The holder has to update the IEC details online every year during April to June, even when nothing has changed, or the IEC is de-activated (FTP 2023, para 2.05). Check its status before you quote the number. Next, the GST registration certificate, Form GST REG-06, downloaded from the GST portal; no physical certificate is issued. The portal's public taxpayer search shows a GSTIN's legal name, status and return filing, so the legal name on the form should match it. Add the company's incorporation documents, and bank details on letterhead, signed, in that same legal name. Rules change; confirm with your advisor.",
+      "## What quality and capability evidence should go with the form?",
+      "Send what you can show, not what you plan to have. A machine list with working envelopes. The inspection equipment you use. Any quality certification, with its scope and expiry date. A sample inspection report with measured values, from a part you made for this purpose or shared with the other customer's permission. These are the same things a buyer looks at when choosing a plant ([how buyers choose a machined parts plant in India](https://sourza.com/resources/vetting-a-machined-parts-plant-in-india)). If you can supply mill test certificates to EN 10204 3.1, say so ([mill test certificates](https://sourza.com/resources/mill-test-certificates-ask-for-en-10204-3-1-in-the-rfq)), and list the documents that travel with each shipment ([export documents for UAE buyers](https://sourza.com/resources/export-documents-for-uae-buyers-of-machined-parts)).",
+      "## What should you do when a question doesn't apply to your plant?",
+      "Say so in one line, and say why: \"Not applicable: plating goes to an outside plater; we can name it on request.\" A blank reads as a gap. A guessed yes is worse, because it sits in the buyer's file as a promise. If the form asks for a certification you don't hold, write that you don't hold it and what you do instead. If a question is unclear, ask the buyer before you answer. The plant stays the exporter, and the form is in its name. Supplier registration is between your plant and the buyer.",
+      "Picture this: a quote is accepted, and the supplier registration form arrives the same week. The IEC wasn't updated in the April to June window, the bank letter still carries an old trading name, and the sample inspection report shows another customer's drawing. The PO waits while the plant fixes all three.",
+      "In short: Have your IEC, GST certificate, company documents, signed bank details and quality evidence ready before a Gulf buyer's supplier registration form arrives. Keep them in one legal name, and answer every question, even if the answer is \"not applicable\".",
+      "Make machined parts for export to the Gulf? Tell us about your plant and how you work. [Tell us about your plant](https://sourza.com/#introduction)",
+    ],
+  },
+  {
     slug: "india-uae-cepa-rules-of-origin-for-machined-parts",
     title: "Rules of origin under India–UAE CEPA: when machined parts count as Indian",
     date: "2026-12-07",
