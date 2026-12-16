@@ -26,6 +26,28 @@ export type Article = {
 
 export const ARTICLES: Article[] = [
   {
+    slug: "surface-finish-and-coating-on-machined-parts-from-india",
+    title: "Surface finish and coating on machined parts from India: what to put in the RFQ and check on arrival",
+    date: "2026-12-16",
+    summary:
+      "State surface finish on the drawing as a value against a named standard, and name the coating type, thickness and standard in the RFQ.",
+    bucket: "sourcing",
+    body: [
+      "State surface finish on the drawing as a value against a named standard, and name the coating type, thickness and standard in the RFQ. Then every Indian plant quotes the same finish, and the inspection report can show it. \"Good finish\" and \"zinc plated\" are not specifications. Each plant reads them its own way, and the quotes stop being comparable.",
+      "## How should the drawing state surface finish, and against which standard?",
+      "Put the parameter (for example Ra or Rz) and its limit on each surface that matters, not one general note for the whole part. The current ISO standard for indicating surface texture on drawings is ISO 21920-1:2021, which replaced ISO 1302:2002. If your drawings still cite the older standard, say in the RFQ which one applies, so the plant reads the symbols the way your engineer meant them. Mark the functional faces: a sealing face, a bearing seat, a sliding bore. A plant may price finish face by face. An unmarked face gets whatever the machining leaves.",
+      "## What should the RFQ say about coating or plating: type, thickness and standard?",
+      "Three things: the coating type, the thickness with its limits, and the standard it is applied and checked to. Then say where it goes: all over, or with threads, bores and mating faces masked. And say whether the drawing dimensions apply before or after coating, because that decides whether a plated thread still takes its gauge ([what to put in an RFQ for machined parts](https://sourza.com/resources/rfq-for-machined-parts-what-to-put-in-it-before-you-send)). If you want a corrosion test, name it and set its terms yourself. ISO 9227:2022 (amended 2024) describes the neutral, acetic acid and copper-accelerated salt spray tests, but it does not set the exposure period or how to judge the results; it leaves those to the product specification. In an RFQ, that means you.",
+      "## Is the coating done in-house or sent out, and does it matter for lead time and certificates?",
+      "Ask, and have the answer in the quote. A machining plant may coat in-house or send parts to an outside coater. Either can work. It changes three things: lead time, because parts leave the plant and come back ([lead time in a quote to a Gulf buyer](https://sourza.com/resources/lead-time-in-a-quote-to-a-gulf-buyer)); who issues the coating certificate; and how a coating problem gets traced. Where heat treatment is also involved, ask which comes first ([heat treatment in a quote to a Gulf buyer](https://sourza.com/resources/heat-treatment-in-a-quote-to-a-gulf-buyer)). The plant stays the exporter and answers for the finished part it ships, whoever did the coating.",
+      "## What should the inspection report show for finish and coating?",
+      "Measured values against the drawing callout, not ticks. For surface finish: the parameter, the value measured on each marked face, and the instrument. For coating: the thickness readings and the method used. ISO 2178:2016 covers the magnetic method for non-magnetic coatings on magnetic base metals such as carbon steel; ISO 2360:2017 covers the eddy-current method for non-conductive coatings on non-magnetic metals, including anodised coatings on aluminium. Ask for both on the first article ([first article inspection](https://sourza.com/resources/first-article-inspection-for-machined-parts-from-india)) and again with the batch. On arrival, look before you sign the receipt: bare patches, flaking at edges, coating in threads that should have been masked.",
+      "Picture this: the parts arrive plated, the threads weren't masked, and the gauge won't go in. The report says \"coating OK\". It gives no thickness and says nothing about the threads. From the paperwork, nobody can show where it went wrong.",
+      "In short: State surface finish on the drawing as a value against a named standard, and name the coating type, thickness and standard in the RFQ. Then ask for measured values for both in the inspection report.",
+      "Got a part you're trying to source? Send us the drawing or a plain description and we'll turn it into a brief. [Tell us about your part](https://sourza.com/#introduction)",
+    ],
+  },
+  {
     slug: "supplier-registration-with-a-gulf-buyer",
     title: "Supplier registration with a Gulf buyer: the documents to have ready before the form arrives",
     date: "2026-12-09",
