@@ -26,6 +26,28 @@ export type Article = {
 
 export const ARTICLES: Article[] = [
   {
+    slug: "tolerances-and-gdt-on-drawings-for-machined-parts-from-india",
+    title: "Tolerances and GD&T on drawings for machined parts from India: what to state so every quote matches",
+    date: "2026-12-17",
+    summary:
+      "Put every tolerance that matters on the drawing, and name the general tolerance and GD&T standard with their editions.",
+    bucket: "sourcing",
+    body: [
+      "Put every tolerance that matters on the drawing, and name the general tolerance and GD&T standard with their editions. Mark the critical features, so every Indian plant quotes against the same part. A title block that says \"general tolerances apply\" and names no standard leaves each plant to fill the gap its own way. The gaps come back as prices that don't compare.",
+      "## Which tolerances should be on the drawing, and which can a general tolerance note cover?",
+      "Anything that decides fit or function gets its own tolerance: bores, shaft diameters, mating faces, hole positions. The general note covers the rest, and it should name the standard and the class. ISO 2768:2026, published in November 2026, replaced ISO 2768-1:1989 for general tolerances on linear and angular sizes. It covers sizes, not distances. General geometrical tolerances, once in ISO 2768-2:1989, now sit in ISO 22081:2021. If your drawings still cite the 1989 parts, say in the RFQ which edition applies, so nobody reads your class against a different table ([what to put in an RFQ for machined parts](https://sourza.com/resources/rfq-for-machined-parts-what-to-put-in-it-before-you-send)).",
+      "## Which GD&T standard is the drawing to, and why should the RFQ say so?",
+      "There are two systems. ISO 1101:2017 sets the ISO symbol language for tolerances of form, orientation, location and run-out. ASME Y14.5-2018, reaffirmed in 2024, is the ASME standard for dimensioning and tolerancing, with its own rules and defaults. Many symbols look alike. The rules behind them are set separately. So put the standard and its edition on the drawing, or in the RFQ if the drawing doesn't say. Then check the datums. On the ISO side, datums and datum systems are covered by [ISO 5459:2024](https://www.iso.org/standard/87855.html). A feature control frame that points at a datum nobody can locate on the part gets measured from wherever the inspector decides.",
+      "## Which features are critical, and how should the drawing or RFQ mark them?",
+      "Mark them on the drawing and list them in the RFQ. A plant may price tolerance feature by feature. A tight tolerance on a face that doesn't need it costs you on every quote; a loose one on a face that does costs you at assembly. Ask each plant to say, before it quotes, which tolerances it can't hold with its current process. That conversation is cheaper now than after the first article. Then the quotes you compare hold the same drawing ([how to compare machined parts quotes](https://sourza.com/resources/how-to-compare-machined-parts-quotes-from-indian-plants)).",
+      "## How will the plant measure the tolerances, and what should the inspection report show?",
+      "Ask in the RFQ, and have the answer in the quote. For each critical feature, the report shows the drawing callout, the measured value and the method or instrument type. Not ticks. On the first article, every dimension and callout on the drawing ([first article inspection](https://sourza.com/resources/first-article-inspection-for-machined-parts-from-india)); on batches, the critical features at the sampling you agreed. Where a face also has a finish callout, put it in the same report ([surface finish and coating](https://sourza.com/resources/surface-finish-and-coating-on-machined-parts-from-india)). The plant stays the exporter and answers for the part it ships against the drawing you sent.",
+      "Picture this: two plants quote the same bracket, and one price is well below the other. The cheaper plant read the bolt-hole positions from the bottom edge. Your engineer meant a datum on the back face, but it was never marked on the drawing. Both readings fit the drawing. The drawing didn't say which reading you meant.",
+      "In short: Put every tolerance that matters on the drawing, and name the general tolerance and GD&T standard with their editions. Mark the critical features, and ask for measured values against each in the inspection report.",
+      "Got a part you're trying to source? Send us the drawing or a plain description and we'll turn it into a brief. [Tell us about your part](https://sourza.com/#introduction)",
+    ],
+  },
+  {
     slug: "payment-terms-in-a-quote-to-a-gulf-buyer",
     title: "Payment terms in a quote to a Gulf buyer: how to state advance, balance and letter of credit",
     date: "2026-12-17",
