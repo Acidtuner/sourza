@@ -26,6 +26,28 @@ export type Article = {
 
 export const ARTICLES: Article[] = [
   {
+    slug: "partial-shipments-to-a-gulf-buyer",
+    title: "Partial shipments to a Gulf buyer: how to state split deliveries in your quote",
+    date: "2026-12-18",
+    summary:
+      "If you may ship an order in lots, put each lot's quantity, date, Incoterm, documents and payment trigger in the quote.",
+    bucket: "sourcing",
+    body: [
+      "If you may ship an order in lots, put each lot's quantity, date, Incoterm, documents and payment trigger in the quote. Keep the same Incoterm for every lot, and send each lot with its own invoice and packing list. A buyer who reads \"partial shipments allowed\" and nothing else can't plan stores, a customs broker or payments around it. Write the lots into the quote, then into the purchase order (PO), before anyone cuts metal.",
+      "## When does a split delivery make sense, and who should propose it?",
+      "It can make sense when the order is more than one batch on your machines, when material reaches you in stages, or when the buyer needs some parts on site before the full quantity is ready. Either side can propose it. If the request for quotation (RFQ) gives one date for the whole quantity and you can only meet it in two lots, say so in the quote, not after the PO. Give a date for each lot and say when the clock starts for each, as you would for a single [lead time](https://sourza.com/resources/lead-time-in-a-quote-to-a-gulf-buyer). If the RFQ says no partial shipments, quote one lot, or ask before you quote.",
+      "Picture this: an RFQ asks for 400 flanges by one date, but your plant can finish 200 in four weeks and the other 200 four weeks later. You quote two lots, each with its own dispatch date and the same Incoterm. The buyer can then accept the plan or push back before the PO, not after.",
+      "## What should the quote say: quantities, dates and Incoterm per lot?",
+      "Give one line per lot in the quote: lot number, part number, quantity, dispatch date, and the Incoterm with its named place. Keep the Incoterm the same for every lot unless both sides agree otherwise in writing, so delivery ends at the same point each time ([how to quote against a Gulf RFQ](https://sourza.com/resources/how-to-quote-against-a-gulf-rfq)). Say whether the price per piece is the same across lots, and whether packing and freight are charged per lot. Say what happens if one lot slips: does the next lot move with it, or keep its date? The plant stays the exporter for every lot.",
+      "## How do partial shipments change the export documents?",
+      "Each lot leaves as its own shipment, so plan for each lot to carry its own commercial invoice, packing list and transport document, with lot quantities that add up to the PO ([export documents for UAE buyers](https://sourza.com/resources/export-documents-for-uae-buyers-of-machined-parts)). If the buyer claims the India\u2013UAE CEPA preference, plan one certificate of origin per lot. The agreement says the certificate \"shall be valid for only one import and shall include one or more products\", and that the number and date of the commercial invoice go in the box reserved for them (Article 3.14, paragraphs 5 and 6). So the plant applies on eCoO 2.0 against each lot's own invoice ([CEPA certificate of origin, step by step](https://sourza.com/resources/cepa-certificate-of-origin-for-exports-to-the-uae-step-by-step)). Rules change; confirm with your advisor.",
+      "## How do payment terms and a letter of credit treat partial shipments?",
+      "On the default 30/70 TT, tie each payment to a named event. One way to write it: 30% advance by TT on the PO for the whole order, then 70% of each lot's value by TT against a copy of that lot's bill of lading ([payment terms in a quote to a Gulf buyer](https://sourza.com/resources/payment-terms-in-a-quote-to-a-gulf-buyer)). If the buyer pays by letter of credit (LC) and the credit says it is subject to UCP 600, article 31(a) reads: \"Partial drawings or shipments are allowed.\" The credit can still modify or exclude that (article 1), so read its partial-shipment field. Under article 31(b), goods shipped on the same means of conveyance for the same journey and destination are not treated as a partial shipment, even if they travel on more than one transport document. If it sets instalments within given periods and one is not shipped in its period, article 32 says the credit \"ceases to be available for that and any subsequent instalment.\" Match the lot dates in your quote to the dates in the credit before you accept it. Confirm with your bank or advisor.",
+      "In short: If you may ship an order in lots, put each lot's quantity, date, Incoterm, documents and payment trigger in the quote. Give each lot its own invoice, packing list and, where CEPA applies, certificate of origin, and tie each payment to a named event for that lot.",
+      "Make machined parts for export to the Gulf? Tell us about your plant and how you work. [Tell us about your plant](https://sourza.com/#introduction)",
+    ],
+  },
+  {
     slug: "tolerances-and-gdt-on-drawings-for-machined-parts-from-india",
     title: "Tolerances and GD&T on drawings for machined parts from India: what to state so every quote matches",
     date: "2026-12-17",
