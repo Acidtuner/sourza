@@ -26,6 +26,28 @@ export type Article = {
 
 export const ARTICLES: Article[] = [
   {
+    slug: "tooling-in-quotes-from-indian-plants",
+    title: "Tooling in quotes from Indian plants: who pays, who owns it and where it stays",
+    date: "2026-12-21",
+    summary:
+      "Ask each Indian plant to show tooling as a separate one-time line, so quotes compare on the same basis.",
+    bucket: "sourcing",
+    body: [
+      "Ask each Indian plant to show tooling as a separate one-time line, so quotes compare on the same basis. Agree in the purchase order (PO) who owns it once it is paid for, where it is kept and how it is returned. Tooling is the line nobody reads until the repeat order, or the day you want to move the part. By then it's an argument, not a line item.",
+      "## What counts as tooling on a machined part: fixtures, special cutters and gauges?",
+      "On a machined part, tooling means the items made or bought for your part alone. Fixtures that hold it on the machine. Special cutters or form tools for a profile a standard tool can't cut. Gauges that check a feature on the shop floor. Standard cutters, inserts and general measuring instruments are the plant's running cost, not tooling. Programming and setup sit in between: one plant lists them, another doesn't. Ask whether programming and setup are charged once or folded into the unit price, and list them apart from the tooling items. Ask the plant to name each tooling item in the quote. \"Tooling: included\" doesn't tell you whether a fixture exists.",
+      "## Should tooling be a separate line in the quote or spread across the part price?",
+      "Ask for a separate line. One plant puts a fixture into a one-time charge; another spreads it across the unit price. Neither is wrong, but you can't compare them until both sit on the same basis ([how to compare machined parts quotes from Indian plants](https://sourza.com/resources/how-to-compare-machined-parts-quotes-from-indian-plants)). A separate line also tells you what you've already paid for when the order repeats: tooling charged once shouldn't come back in the repeat price. If a plant prefers to spread it, ask over what quantity, and what happens if you order less. Put the request in the request for quotation (RFQ) itself, next to quantity and drawing revision ([what to put in an RFQ](https://sourza.com/resources/rfq-for-machined-parts-what-to-put-in-it-before-you-send)). Ask the quote to say when the tooling charge falls due: with the 30% advance on the default 30/70 TT, or invoiced on its own ([how to quote against a Gulf RFQ](https://sourza.com/resources/how-to-quote-against-a-gulf-rfq)).",
+      "Picture this: two Indian plants quote the same bracket. One shows a fixture as a one-time line and a lower unit price. The other shows a unit price only. Work out both totals at the quantity you'll actually order, with the first plant's fixture line included, before you compare. Then ask the second plant whether its price carries a fixture, and who would own it.",
+      "## Who owns the tooling once it's paid for, and what should the PO say about it?",
+      "Paying for tooling and owning it are the same thing only if the paper says so. Write it into the PO: who owns each listed item once the charge is paid, that it is used only for your parts, that the plant keeps it in working order, and who pays to repair or replace it when it wears out. Keep a tooling list both sides sign, and ask the plant to mark each item as yours where it can. If the plant designed the fixture, say whether its drawing comes with it. Confirm the contract wording with your advisor.",
+      "## Where is the tooling kept, and what happens to it if you move the part to another plant?",
+      "The tooling stays at the plant that uses it, so the PO should say where it is stored, how long it is kept after the last order, and how it comes back. Agree the return terms before the first part ships: notice period, who packs it, who pays the freight, and on which Incoterm. A fixture proven at one plant still has to prove itself at the next. Plan a fresh first article there and tell the new plant before it quotes ([first article inspection](https://sourza.com/resources/first-article-inspection-for-machined-parts-from-india)).",
+      "In short: Ask each Indian plant to show tooling as a separate one-time line, so quotes compare on the same basis. Agree in the PO who owns it once it is paid for, where it is kept and how it comes back if you move the part.",
+      "Got a part you're trying to source? Send us the drawing or a plain description and we'll turn it into a brief. [Tell us about your part](https://sourza.com/#introduction)",
+    ],
+  },
+  {
     slug: "partial-shipments-to-a-gulf-buyer",
     title: "Partial shipments to a Gulf buyer: how to state split deliveries in your quote",
     date: "2026-12-18",
