@@ -26,6 +26,28 @@ export type Article = {
 
 export const ARTICLES: Article[] = [
   {
+    slug: "gst-on-export-quotes-to-a-gulf-buyer-zero-rating-and-the-lut",
+    title: "GST on export quotes to a Gulf buyer: zero-rating and the LUT",
+    date: "2026-12-23",
+    summary:
+      "Export of machined parts outside India is a zero-rated supply under Section 16 of the IGST Act, 2017, so do not add Indian GST to a Gulf buyer's quote.",
+    bucket: "policy",
+    body: [
+      "Export of machined parts outside India is a zero-rated supply under Section 16 of the IGST Act, 2017, so do not add Indian GST to a Gulf buyer's quote. Under Section 16 of the Integrated Goods and Services Tax (IGST) Act, 2017 ([India Code, IGST Act 2017](https://www.indiacode.nic.in/handle/123456789/2251)), if your plant plans to export without paying IGST upfront, file a Letter of Undertaking (LUT) in Form GST RFD-11 on the Goods and Services Tax (GST) portal before the goods leave the shop floor, and state clearly in the quote that the export price excludes Indian GST. Rules change; confirm with your advisor.",
+      "## Why should an export quote state its GST treatment upfront?",
+      "A Gulf buyer reading a quote from an Indian plant expects an export price, not a domestic tax line. When a plant that mainly supplies Indian buyers copies its domestic quote sheet, an extra tax line either makes the quote look high against other bids or triggers a round of emails over what is actually payable ([how to quote against a Gulf RFQ](https://sourza.com/resources/how-to-quote-against-a-gulf-rfq)). Your plant stays the exporter on record; Sourza takes no title, holds no funds, and books no freight. Saying plainly on the quote that the supply is an export outside India and carries no Indian GST removes that ambiguity before the purchase order is raised. Keep the tax line separate from any export incentive line as well ([RoDTEP in export quotes](https://sourza.com/resources/rodtep-in-export-quotes)).",
+      "## What does the LUT do, and when do you need to file it?",
+      "Under the GST portal rules for Form GST RFD-11, a registered Indian exporter supplying goods outside India without payment of IGST must furnish an LUT on the GST portal prior to export ([GST Portal FAQ on Form GST RFD-11](https://tutorial.gst.gov.in/userguide/refund/Furnishing_of_Letter_of_Undertaking_for_Export_of_Goods_or_Services.htm)). Filing is done online under Services > User Services > Furnish Letter of Undertaking (LUT) using the authorised signatory's Digital Signature Certificate (DSC) or Electronic Verification Code (EVC), and the portal issues an Application Reference Number (ARN) and PDF acknowledgement ([GST Portal manual for Form GST RFD-11](https://tutorial.gst.gov.in/userguide/refund/Furnishing_of_Letter_of_Undertaking.htm)). An LUT is filed per financial year and moves to Expired status at the end of that financial year. If your order ships in April and your previous year's LUT expired on 31 March, you need the new year's LUT filed before dispatch.",
+      "## What belongs on the export invoice and dispatch file?",
+      "Keep the LUT acknowledgement in the same export folder as the commercial invoice, packing list, and shipping bill ([export documents for UAE buyers of machined parts](https://sourza.com/resources/export-documents-for-uae-buyers-of-machined-parts)). Your export invoice and shipping bill need to match the zero-rated route you are using, whether under LUT without payment of IGST or, where eligible, with payment of IGST. Check the exact invoice wording and any export-timeline conditions with your chartered accountant or GST advisor before the first shipment leaves, and keep the ARN handy for your customs house agent.",
+      "Picture this: a shop quotes a UAE buyer in March, finishes machining in early April, and hands the crate to its customs broker with last year's LUT number on the invoice. The shipment stalls at customs clearance while the plant rushes to file the new financial year's Form GST RFD-11. Filing before the financial year turns avoids that hold.",
+      "## Does Indian GST cover the buyer's import taxes in the Gulf?",
+      "No. Zero-rating under Indian GST applies only to Indian tax on the export leg. Import duty, customs clearance charges, and local Value Added Tax (VAT) in the destination country sit under the [Incoterm](https://sourza.com/resources/fob-vs-cif-vs-dap-for-machined-parts-from-india) agreed in the quote and purchase order, not under Indian GST. State the Incoterm on the quote alongside the currency and payment terms ([payment terms in a quote to a Gulf buyer](https://sourza.com/resources/payment-terms-in-a-quote-to-a-gulf-buyer)), so neither side confuses Indian export tax with destination import charges. Whether to export under LUT or another permitted route, and how to handle input tax credit, are tax decisions for your own business. Rules change; confirm with your advisor.",
+      "In short: Export of machined parts outside India is a zero-rated supply under Section 16 of the IGST Act, 2017, so do not add Indian GST to a Gulf buyer's quote. File Form GST RFD-11 (LUT) on the GST portal for the active financial year before dispatch, match the route on your export invoice, and confirm the current rules with your advisor.",
+      "Make machined parts for export to the Gulf? Tell us about your plant and how you work. [Tell us about your plant](https://sourza.com/#introduction)",
+    ],
+  },
+  {
     slug: "tooling-in-quotes-from-indian-plants",
     title: "Tooling in quotes from Indian plants: who pays, who owns it and where it stays",
     date: "2026-12-21",
