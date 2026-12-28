@@ -26,6 +26,28 @@ export type Article = {
 
 export const ARTICLES: Article[] = [
   {
+    slug: "sourcing-machined-parts-from-india-in-2027",
+    title: "Sourcing machined parts from India in 2027: five buyer habits to rethink",
+    date: "2026-12-28",
+    summary:
+      "To shortlist Indian machine shops cleanly in 2027, send complete RFQs, compare landed scope, align export papers early and keep a backup plant.",
+    bucket: "sourcing",
+    body: [
+      "To shortlist Indian machine shops cleanly in 2027, send complete RFQs, compare landed scope, align export papers early and keep a backup plant. Procurement and engineering teams across the UAE and wider Gulf rarely lose weeks on the machining itself. Delays often happen before the purchase order (PO) is raised or after the parts are packed—when an incomplete specification triggers email rounds, quotes arrive on mismatched terms, or export paperwork surfaces at dispatch.",
+      "## Why do incomplete RFQs slow down quotes from Indian machine shops?",
+      "Sending a part sketch with a quantity and waiting for shops to ask follow-up questions turns every enquiry into rounds of follow-up email. When drawing revision, material grade, tolerances, surface finish, batch size and Incoterm are missing from the first request for quotation (RFQ), each Indian plant fills in the blanks differently ([RFQ for machined parts: what to put in it before you send](https://sourza.com/resources/rfq-for-machined-parts-what-to-put-in-it-before-you-send)). Moving to a clean, complete brief upfront lets plants quote the same part on the same basis without guessing.",
+      "## Why should you compare landed scope instead of unit price alone?",
+      "Lining up three PDFs and picking the lowest unit rate often hides what sits outside the line item. One plant may include tooling, mill test certificates (MTCs), split-lot schedules and export packing under DAP, while another quotes FOB with tooling ownership or partial-lot terms left open ([how to compare machined parts quotes from Indian plants](https://sourza.com/resources/how-to-compare-machined-parts-quotes-from-indian-plants); [tooling in quotes from Indian plants](https://sourza.com/resources/tooling-in-quotes-from-indian-plants); [partial shipments to a Gulf buyer](https://sourza.com/resources/partial-shipments-to-a-gulf-buyer)). The plant stays the exporter on record; Sourza takes no title, holds no funds and books no freight. Comparing landed scope on a single checklist keeps the cheapest-looking quote from becoming the most expensive delivery.",
+      "Picture this: Plant A quotes a lower unit price on FOB with tooling and export crating listed as extras, while Plant B quotes a higher unit price on DAP with tooling, packing and material certificates included. Until both quotes are placed on the same scope, the unit numbers do not compare.",
+      "## When should export documents and CEPA paperwork be agreed?",
+      "Treat the commercial invoice, packing list, HS code, wood-packing compliance and preferential origin certificate as part of the PO stage, not a dispatch-day chore ([export documents for UAE buyers of machined parts](https://sourza.com/resources/export-documents-for-uae-buyers-of-machined-parts)). If you plan to claim India–UAE CEPA preference, agree early on whether the plant can supply the required Certificate of Origin and supporting declarations ([CEPA Certificate of Origin for exports to the UAE: step by step](https://sourza.com/resources/cepa-certificate-of-origin-for-exports-to-the-uae-step-by-step)). Fixing a mismatched HS code or missing origin document after the container leaves port slows customs clearance and adds storage charges. Rules change; confirm with your advisor.",
+      "## Why is relying on a single shop or a PDF brochure risky in 2027?",
+      "A long-standing relationship with one reliable machine shop works smoothly until that shop hits a capacity bottleneck, a specialty-alloy delay or an unexpected shutdown. When a buyer has no ranked backup plant ready, a routine repeat order turns into a rushed search from scratch. Relying on glossy PDF company profiles carries a similar blind spot: generic brochures rarely show whether a shop can hold a specific tolerance, run the required machine envelope or handle your batch size. In 2027, Gulf buyers may get steadier lead times by shortlisting plants against a structured capability brief and keeping a ranked backup alongside their primary shop.",
+      "In short: To shortlist Indian machine shops cleanly in 2027, send complete RFQs, compare landed scope, align export papers early and keep a backup plant. A clean brief and a ranked plant shortlist cut back-and-forth before the PO is raised.",
+      "Got a part you're trying to source? Send us the drawing or a plain description and we'll turn it into a brief. [Tell us about your part](https://sourza.com/#introduction)",
+    ],
+  },
+  {
     slug: "quote-validity-on-machined-parts-from-india",
     title: "Quote validity on machined parts from India: how long a price holds and what moves it",
     date: "2026-12-25",
